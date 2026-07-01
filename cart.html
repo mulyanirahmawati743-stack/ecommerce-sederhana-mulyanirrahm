@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Keranjang Belanja | MOEL ATELIE</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="bg-[#F8F5F1]">
+
+<!-- Navbar -->
+
+<nav class="bg-white shadow-md">
+
+<div class="max-w-6xl mx-auto flex justify-between items-center p-5">
+
+<h1 class="text-3xl font-bold text-[#A67C52]">
+MOEL ATELIE
+</h1>
+
+<div class="space-x-8">
+
+<a href="index.html" class="hover:text-[#A67C52]">
+Beranda
+</a>
+
+<a href="cart.html" class="text-[#A67C52] font-semibold">
+<i class="fa-solid fa-cart-shopping"></i>
+Cart
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Judul -->
+
+<div class="max-w-5xl mx-auto p-8">
+
+<h1 class="text-4xl font-bold text-[#6B4F3B] mb-2">
+
+Keranjang Belanja
+
+</h1>
+
+<p class="text-gray-500 mb-8">
+
+Pastikan produk yang kamu pilih sudah sesuai sebelum melanjutkan ke checkout.
+
+</p>
+
+<!-- Produk -->
+
+<div class="bg-white rounded-3xl shadow-lg p-6 mb-6">
+
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+<div class="flex items-center gap-5">
+
+<img src="Sunny Chic Bag.jpeg"
+
+class="w-32 h-32 rounded-2xl object-cover">
+
+<div>
+
+<h3 class="text-xl font-semibold">
+
+Sunny Chic Bag
+
+</h3>
+
+<p class="text-gray-500">
+
+Jumlah : 1
+
+</p>
+
+<p class="text-[#A67C52] font-bold text-lg">
+
+Rp 139.000
+
+</p>
+
+</div>
+
+</div>
+
+<div class="text-right">
+
+<p class="font-semibold">
+
+Subtotal
+
+</p>
+
+<p class="text-2xl font-bold text-[#A67C52]">
+
+Rp 139.000
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Ringkasan -->
+
+<div class="bg-white rounded-3xl shadow-lg p-8">
+
+<h2 class="text-2xl font-bold text-[#6B4F3B] mb-6">
+
+Ringkasan Belanja
+
+</h2>
+
+<div class="flex justify-between mb-3">
+
+<p>Subtotal</p>
+
+<p>Rp 139.000</p>
+
+</div>
+
+<div class="flex justify-between mb-3">
+
+<p>Ongkos Kirim</p>
+
+<p>Rp 20.000</p>
+
+</div>
+
+<hr class="my-4">
+
+<div class="flex justify-between text-xl font-bold text-[#A67C52]">
+
+<p>Total</p>
+
+<p>Rp 159.000</p>
+
+</div>
+
+<button onclick="goToCheckout()"
+
+class="mt-8 w-full bg-[#A67C52] hover:bg-[#8C6845] text-white py-4 rounded-2xl text-lg font-semibold transition">
+
+Lanjut ke Checkout
+
+<i class="fa-solid fa-arrow-right ml-2"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function goToCheckout(){
+
+window.location.href="checkout.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

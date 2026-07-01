@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pembayaran | MOEL ATELIE</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="bg-[#F8F5F1] min-h-screen">
+
+<div class="max-w-2xl mx-auto p-8">
+
+<div class="bg-white rounded-3xl shadow-xl p-8">
+
+<h1 class="text-3xl font-bold text-center text-[#6B4F3B] mb-2">
+
+Pembayaran
+
+</h1>
+
+<p class="text-center text-gray-500 mb-8">
+
+Pilih metode pembayaran yang kamu inginkan.
+
+</p>
+
+<div class="space-y-5">
+
+<!-- Transfer Bank -->
+
+<div onclick="selectMethod('Transfer Bank')"
+
+class="border-2 border-transparent hover:border-[#A67C52] p-5 rounded-2xl cursor-pointer flex items-center gap-4 transition">
+
+<i class="fa-solid fa-building-columns text-3xl text-[#A67C52]"></i>
+
+<div>
+
+<p class="font-semibold">
+
+Transfer Bank
+
+</p>
+
+<p class="text-sm text-gray-500">
+
+BCA • BNI • Mandiri • BRI
+
+</p>
+
+</div>
+
+</div>
+
+<!-- E-Wallet -->
+
+<div onclick="selectMethod('E-Wallet')"
+
+class="border-2 border-transparent hover:border-[#A67C52] p-5 rounded-2xl cursor-pointer flex items-center gap-4 transition">
+
+<i class="fa-solid fa-wallet text-3xl text-[#A67C52]"></i>
+
+<div>
+
+<p class="font-semibold">
+
+E-Wallet
+
+</p>
+
+<p class="text-sm text-gray-500">
+
+GoPay • OVO • DANA • ShopeePay
+
+</p>
+
+</div>
+
+</div>
+
+<!-- QRIS -->
+
+<div onclick="selectMethod('QRIS')"
+
+class="border-2 border-transparent hover:border-[#A67C52] p-5 rounded-2xl cursor-pointer flex items-center gap-4 transition">
+
+<i class="fa-solid fa-qrcode text-3xl text-[#A67C52]"></i>
+
+<div>
+
+<p class="font-semibold">
+
+QRIS
+
+</p>
+
+<p class="text-sm text-gray-500">
+
+Scan menggunakan aplikasi pembayaran
+
+</p>
+
+</div>
+
+</div>
+
+<!-- COD -->
+
+<div onclick="selectMethod('COD')"
+
+class="border-2 border-transparent hover:border-[#A67C52] p-5 rounded-2xl cursor-pointer flex items-center gap-4 transition">
+
+<i class="fa-solid fa-truck text-3xl text-[#A67C52]"></i>
+
+<div>
+
+<p class="font-semibold">
+
+Cash On Delivery
+
+</p>
+
+<p class="text-sm text-gray-500">
+
+Bayar saat pesanan diterima
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<button onclick="processPayment()"
+
+class="mt-10 w-full bg-[#A67C52] hover:bg-[#8C6845] text-white py-5 rounded-3xl text-xl font-bold transition">
+
+Bayar Sekarang - Rp 159.000
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let selectedMethod="";
+
+function selectMethod(method){
+
+selectedMethod=method;
+
+alert("Metode pembayaran dipilih : " + method);
+
+}
+
+function processPayment(){
+
+if(selectedMethod===""){
+
+alert("Silakan pilih metode pembayaran terlebih dahulu.");
+
+return;
+
+}
+
+window.location.href="success.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
